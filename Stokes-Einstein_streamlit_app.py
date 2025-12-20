@@ -29,7 +29,7 @@ st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s in WATER')
 eta_AIR=18.6e-6
 # as bonus in air
 D_SE_AIR=D_SE*eta_W/eta_AIR
-formatted_eta_AIR = f"{1.0e6*eta_AIR:.2f}"   # 3 digits after decimal
+formatted_eta_AIR = f"{1.0e6*eta_AIR:.1f}"   # 3 digits after decimal
 st.write('... and as bonus in air (viscosity of air ',formatted_eta_AIR,' μPa)')
 formatted_D = f"{D_SE_AIR:.2e}"
 st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s for $R_H=$',formatted_R_H_nm,' nm in AIR')
@@ -37,6 +37,7 @@ formatted_D = f"{1.0e12*D_SE_AIR:.1f}"   # 3 decimal places
 st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s in AIR ')
 st.write('Richard Sear, Dec 2025')
 st.markdown("[Streamlit (Python) code from GitHub](https://github.com/RichardSear/Stokes-Einstein-D-calc)")
+
 
 
 

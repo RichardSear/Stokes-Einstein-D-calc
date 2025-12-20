@@ -22,11 +22,14 @@ st.write(r'$D_{SE}=kT/(6\pi\eta_WR_H)$')
 st.markdown("[Wikipedia page for Stokes-Einstein](https://en.wikipedia.org/wiki/Einstein_relation_(kinetic_theory))")
 
 
-#if st.button("Compute S-E D"):
 formatted_D = f"{D_SE:.3e}"
 st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s for $R_H=$',formatted_R_H_nm,' nm')
 formatted_D = f"{1.0e12*D_SE:.1f}"   # 3 decimal places
 st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s')
+st.write('Richard Sear, Dec 2025')
+st.markdown("[streamlit (Python) from GitHub](https://github.com/RichardSear/Stokes-Einstein-D-calc)")
+
+
 
 
 

@@ -19,11 +19,12 @@ D_SE=kT/(6.0*pi*eta_W*R_H)
 st.write('Stokes-Einstein expression:')
 st.write(r'$D_{SE}=kT/(6\pi\eta_WR_H)$')
 
-if st.button("Compute S-E D"):
-    formatted_D = f"{D_SE:.3e}"
-    st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s')
-    formatted_D = f"{1.0e12*D_SE:.3f}"   # 3 decimal places
-    st.write("Result:", formatted_D,r' μm$^2$/s')
+#if st.button("Compute S-E D"):
+formatted_D = f"{D_SE:.3e}"
+st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s')
+formatted_D = f"{1.0e12*D_SE:.3f}"   # 3 decimal places
+st.write("Result:", formatted_D,r' μm$^2$/s')
+
 
 
 

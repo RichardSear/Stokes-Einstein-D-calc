@@ -13,6 +13,7 @@ formatted_eta_W = f"{1.0e3*eta_W:.2f}"   # 3 digits after decimal
 st.write('viscosity of water ',formatted_eta_W,' mPa')
 
 R_H_nm = st.number_input(r"enter hydrodynamic radius $R_H$ in nanometres", value=1.0)
+formatted_R_H_nm = f"{R_H_nm:.2f}"   # 2 digits after decimal
 R_H=R_H_nm*1.0e-9
 #b = st.number_input("Second number", value=0.0)
 D_SE=kT/(6.0*pi*eta_W*R_H)
@@ -23,9 +24,10 @@ st.markdown("[Wikipedia page for Stokes-Einstein](https://en.wikipedia.org/wiki/
 
 #if st.button("Compute S-E D"):
 formatted_D = f"{D_SE:.3e}"
-st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s')
+st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s for $R_H=$',formatted_R_H_nm,' nm')
 formatted_D = f"{1.0e12*D_SE:.3f}"   # 3 decimal places
-st.write("Result:", formatted_D,r' μm$^2$/s')
+st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s')
+
 
 
 

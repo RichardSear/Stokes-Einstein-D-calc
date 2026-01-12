@@ -26,6 +26,7 @@ formatted_D = f"{D_SE:.2e}"
 st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s for $R_H=$',formatted_R_H_nm,' nm in WATER')
 formatted_D = f"{1.0e12*D_SE:.1f}"   # 3 decimal places
 st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s in WATER')
+#
 eta_AIR=18.6e-6
 # as bonus in air
 D_SE_AIR=D_SE*eta_W/eta_AIR
@@ -35,24 +36,15 @@ formatted_D = f"{D_SE_AIR:.2e}"
 st.write(r"$D_{SE}=$ ", formatted_D,r' m$^2$/s for $R_H=$',formatted_R_H_nm,' nm in AIR')
 formatted_D = f"{1.0e12*D_SE_AIR:.1f}"   # 3 decimal places
 st.write(r"$D_{SE}=$ ", formatted_D,r' μm$^2$/s in AIR ')
+#
+rho_mass=1.0e3
+g=10.0
+v_sediment=(2.0/9.0)*rho_mass*g*R_H**2/eta_AIR
+formatted_v_sed = f"{v_sediment:.2e}"
+st.write('now for sedimentation in AIR')
+st.write(r"sedimentation speed= ", formatted_v_sed,r' m/s in AIR ')
+st.write(r'assuming compact and mass density of water (1000 kg/m$^2$)')
+
+#
 st.write('Richard Sear, Dec 2025')
 st.markdown("[Streamlit (Python) code from GitHub](https://github.com/RichardSear/Stokes-Einstein-D-calc)")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
